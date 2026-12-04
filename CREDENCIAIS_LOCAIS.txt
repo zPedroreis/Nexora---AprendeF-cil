@@ -1,0 +1,9 @@
+APRENDE FÁCIL - CREDENCIAIS LOCAIS
+Mantenha este arquivo fora de diretórios públicos e não o compartilhe.
+
+MySQL root (XAMPP): usuário root; senha atualmente vazia e não alterada.
+MySQL da aplicação: usuário aprende_facil_app; senha 3634d160ff9ae04bce4d3a36238ad9db1577b72f3c0e93c012362c9a253e3cb4
+Administrador do site: usuário admin; senha 357508b86e13052ddf77c23ade3d83ae8b9c0544fd8479ed3589aaacf5b38016
+Segredo cookie phpMyAdmin: 7ce15a3df6409942039a490b6cc14fffa8172fa6232bce3cbc244a49281f1fed
+
+O administrador do site deve ser inicializado com npm run admin:bootstrap.

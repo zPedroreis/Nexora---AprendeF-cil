@@ -1,0 +1,23 @@
+{
+  "name": "aprende-facil",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Plataforma local de treinamento industrial da Indústria Santa Clara",
+  "main": "server/src/server.js",
+  "scripts": {
+    "start": "node server/src/server.js",
+    "db:provision": "node server/src/scripts/provision-database.js",
+    "db:check": "node server/src/scripts/check-database.js",
+    "admin:bootstrap": "node server/src/scripts/bootstrap-admin.js",
+    "credentials:generate": "node scripts/generate-local-credentials.js"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-rate-limit": "^8.7.5",
+    "helmet": "^8.3.0",
+    "multer": "^2.5.0",
+    "mysql2": "^3.14.0"
+  }
+}

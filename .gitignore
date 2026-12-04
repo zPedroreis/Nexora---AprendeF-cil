@@ -1,0 +1,6 @@
+.env
+CREDENCIAIS_LOCAIS.txt
+/storage/
+node_modules/
+npm-debug.log*
+
